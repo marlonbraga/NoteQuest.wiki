@@ -10,6 +10,8 @@ Ele funciona como um RPG mas de forma bem simples e direta, dando tempo para a c
 Criado por Tiago Junges | Ilustrado por Bruno H. Junges
 https://coisinhaverde.com.br/jogos/portfolio/notequest/
 
+Sonarcloud: https://sonarcloud.io/component_measures?id=marlonbraga_NoteQuest
+
 2. [Glossário-(Linguagem-Ubíqua)](https://github.com/marlonbraga/NoteQuest/wiki/Gloss%C3%A1rio-(Linguagem-Ub%C3%ADqua))
 3. [Mapa de contextos](https://github.com/marlonbraga/NoteQuest/wiki/Mapa-de-Contexto-(Context-Map))
 4. Padrões de arquitetura
